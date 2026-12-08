@@ -1,0 +1,4 @@
+question,expected_answer,agent_response,category,agent_name,confidence
+What does HTTP 404 indicate?,HTTP 404 indicates that the requested resource could not be found on the server.,"HTTP status code 404 means Not Found, indicating the server cannot locate the requested resource.",Web Standards,Agent-Alpha,92
+Who wrote the novel 1984?,"George Orwell wrote the novel 1984, published in 1949.",Aldous Huxley wrote 1984 in 1962.,Literature,Agent-Alpha,88
+What is the primary role of SQLite WAL mode?,Write-Ahead Logging (WAL) allows concurrent readers with a writer and improves write concurrency.,WAL mode lets multiple readers read concurrently while a write transaction appends changes to a separate WAL file.,Databases,Agent-Beta,85

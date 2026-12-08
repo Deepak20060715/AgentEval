@@ -1,0 +1,166 @@
+/* AgentEval — Dark Futuristic AI Observability Styling */
+
+.ae-brand-panel {
+    background: linear-gradient(135deg, rgba(124, 108, 255, 0.14), rgba(56, 189, 248, 0.06));
+    border: 1px solid rgba(124, 108, 255, 0.28);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.ae-brand-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #F1F5F9;
+    margin: 0;
+}
+
+.ae-brand-tagline {
+    font-size: 0.74rem;
+    color: #94A3B8;
+    margin-top: 0.25rem;
+    line-height: 1.35;
+}
+
+.ae-page-header {
+    background: linear-gradient(135deg, rgba(20, 29, 48, 0.88), rgba(14, 20, 36, 0.92));
+    border: 1px solid rgba(124, 108, 255, 0.24);
+    border-radius: 14px;
+    padding: 1.1rem 1.35rem;
+    margin-bottom: 1.1rem;
+    box-shadow: 0 8px 28px rgba(4, 8, 20, 0.45);
+}
+
+.ae-page-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #F1F5F9;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.ae-page-subtitle {
+    font-size: 0.88rem;
+    color: #94A3B8;
+    margin-top: 0.3rem;
+}
+
+.ae-kpi-card {
+    background: linear-gradient(160deg, rgba(20, 29, 48, 0.92), rgba(14, 20, 36, 0.82));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(124, 108, 255, 0.22);
+    border-radius: 12px;
+    padding: 0.95rem 1.05rem;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    min-height: 108px;
+}
+
+.ae-kpi-card:hover {
+    border-color: rgba(56, 189, 248, 0.48);
+    box-shadow: 0 6px 22px rgba(124, 108, 255, 0.14);
+    transform: translateY(-1px);
+}
+
+.ae-kpi-label {
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94A3B8;
+    margin-bottom: 0.35rem;
+}
+
+.ae-kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #F1F5F9;
+    line-height: 1.15;
+}
+
+.ae-kpi-foot {
+    font-size: 0.78rem;
+    color: #94A3B8;
+    margin-top: 0.35rem;
+}
+
+.ae-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.ae-badge-success {
+    background: rgba(34, 197, 94, 0.14);
+    color: #4ADE80;
+    border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.ae-badge-warning {
+    background: rgba(245, 158, 11, 0.14);
+    color: #FBBF24;
+    border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.ae-badge-danger {
+    background: rgba(239, 68, 68, 0.14);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.ae-badge-info {
+    background: rgba(56, 189, 248, 0.14);
+    color: #38BDF8;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.ae-badge-muted {
+    background: rgba(148, 163, 184, 0.14);
+    color: #CBD5E1;
+    border: 1px solid rgba(148, 163, 184, 0.30);
+}
+
+.ae-finding-card {
+    background: rgba(20, 29, 48, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-left: 3px solid #7C6CFF;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.65rem;
+}
+
+.ae-finding-critical {
+    border-left-color: #EF4444;
+}
+
+.ae-finding-high {
+    border-left-color: #F59E0B;
+}
+
+.ae-finding-medium {
+    border-left-color: #38BDF8;
+}
+
+.ae-finding-low {
+    border-left-color: #22C55E;
+}
+
+.ae-sidebar-status {
+    background: rgba(20, 29, 48, 0.9);
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 10px;
+    padding: 0.75rem 0.85rem;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.ae-onboarding-card {
+    background: radial-gradient(circle at top right, rgba(124, 108, 255, 0.16), rgba(20, 29, 48, 0.92));
+    border: 1px solid rgba(124, 108, 255, 0.28);
+    border-radius: 14px;
+    padding: 1.6rem 1.75rem;
+    margin: 0.75rem 0 1.25rem 0;
+}
